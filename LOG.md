@@ -22,3 +22,33 @@ Idea: Dado que la camara está siempre a la misma altura y posición, podemos po
 
 **2015/01/16 - Pablo**
 Leído HOG_01_Dalal_2005 ...complicado. ¿Será necesario que leamos?
+
+LSVM está muy jodido de leer....
+Me parece mejor que no leamos nada y que apliquemos nomás. 
+1. Diseñar un método de evaluación
+2. Preparar los sets.
+
+Buscar modelos Haar upper body y lower body
+
+
+Podemos hacer un programa auxiliar para marcar las personas a mano. Bounding box, 4 puntos. 
+De ahí extraer el centro. Podría establecerse un rango de desviación del centro y uno del ancho
+y la altura. El umbral de desviación del centro puede determinarse a partir del ancho marcado a mano, por ej,
+y un factor multiplicador. El rango de desviación del ancho y de la altura, proporciones
+del ancho y altura marcados a mano.
+
+TODO:
+- Buscar forma de seleccionar en OpenCV un rectángulo. O hacerlo en Matlab.
+- GUI?
+- Meter los datos en una tabla. Se podrían leer y meter en un struct por objeto. Luego comparar
+y concluir.
+- Se pueden discriminar las imagenes en donde está el sujeto entero y donde está partido.
+
+set - número - completo - arriba_izq - arriba_der - abajo_izq - abajo_der
+
+Problemas vistos:
+- HOG es lento como para video..tal vez. El del ejemplo hace 200 ms, ver código.
+- Cuando el tipito está lejos, en las imagenes de profundidad no aparece..
+
+***
+
