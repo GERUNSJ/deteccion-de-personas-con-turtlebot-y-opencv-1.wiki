@@ -52,5 +52,14 @@ Problemas vistos:
 
 ***
 **2015/01/17 - Pablo** 
-Probé el programa de prueba ´/home/ppp/opencv/samples/c/facedetect.cpp´
-ls -1 $PWD/*color.png
+Probé el programa de prueba `/home/ppp/opencv/samples/c/facedetect.cpp`, que usa Haar cascades, en el set 1, y los resultados no son buenos. Usé el modelo de persona entera y el de lowerbody (/home/ppp/opencv/data/haarcascades/haarcascade_lowerbody.xml). Se puede llamar con un archivo de texto como argumento, que tenga una lista de todas las imagenes a leer. La lista con full paths se puede obtener con `ls -1 $PWD/*color.png` por ej, para las de color, parado en la carpeta en donde están las imagenes. Para que anduviera comenté
+> //    else if( inputName.size() )
+//    {
+//        image = imread( inputName, 1 );
+//        if( image.empty() )
+//        {
+//            capture = cvCaptureFromAVI( inputName.c_str() );
+//            if(!capture) cout << "Capture from AVI didn't work" << endl;
+//        }
+//    }
+Ejecuté `./testperson2 --cascade="/home/ppp/opencv/data/haarcascades/haarcascade_lowerbody.xml" --scale=1 /home/ppp/vision/dp_databases/set1/dirs_color.txt`
