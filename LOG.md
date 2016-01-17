@@ -62,4 +62,5 @@ Probé el programa de prueba `/home/ppp/opencv/samples/c/facedetect.cpp`, que us
 //            if(!capture) cout << "Capture from AVI didn't work" << endl;
 //        }
 //    }
+
 Ejecuté `./testperson2 --cascade="/home/ppp/opencv/data/haarcascades/haarcascade_lowerbody.xml" --scale=1 /home/ppp/vision/dp_databases/set1/dirs_color.txt`
