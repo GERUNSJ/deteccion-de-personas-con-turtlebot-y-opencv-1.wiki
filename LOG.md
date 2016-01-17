@@ -82,3 +82,5 @@ De haarcascade_lowerbody.xml:
    Still, we found especially the upper body detector to perform amazingly well.
    In contrast to a face detector these detectors will also work at very low
    image resolutions 
+
+Igual revisar para ver si se está usando bien el detector - tamaños de imagen de entrada y otros parámetros..
