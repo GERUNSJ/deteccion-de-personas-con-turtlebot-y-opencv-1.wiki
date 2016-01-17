@@ -65,7 +65,7 @@ Probé el programa de prueba `/home/ppp/opencv/samples/c/facedetect.cpp`, que us
 
 Ejecuté `./testperson2 --cascade="/home/ppp/opencv/data/haarcascades/haarcascade_lowerbody.xml" --scale=1 /home/ppp/vision/dp_databases/set1/dirs_color.txt`
 
-- - - - - - - - - - - - - - - - - - - - 
+-.-.-.-.-.-.-.-.-.-.-.-.--.-.-.-.-.-.-.-.-.-.-
 
 De haarcascade_lowerbody.xml:
 > KNOWN LIMITATIONS
@@ -74,6 +74,7 @@ De haarcascade_lowerbody.xml:
    Sideviews are trickier and it makes a lot of sense to include additional
    modalities for their detection, e.g. motion information. I recommend
    Viola and Jones' ICCV 2003 paper if this further interests you.
+
 2) dont expect these detectors to be as accurate as a frontal face detector.
    A frontal face as a pattern is pretty distinct with respect to other
    patterns occuring in the world (i.e. image "background"). This is not so
