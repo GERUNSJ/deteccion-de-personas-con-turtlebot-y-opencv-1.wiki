@@ -51,4 +51,6 @@ Problemas vistos:
 - Cuando el tipito está lejos, en las imagenes de profundidad no aparece..
 
 ***
-
+**2015/01/17 - Pablo** 
+Probé el programa de prueba ´/home/ppp/opencv/samples/c/facedetect.cpp´
+ls -1 $PWD/*color.png
