@@ -88,4 +88,10 @@ Igual revisar para ver si se está usando bien el detector - tamaños de imagen 
 ***
 
 **2015/01/18 - Pablo**
-Tras mucho rabiar con `opencv/samples/c/latentsvmdetect.cpp` (segmentation faults), descubrí que los modelos están de alguna manera malos, ya que sí funciona con el modelo de `cat.xml` que está en la misma carpeta. Yo probé los modelos `person.xml` y `chairs.xml` que están acá: https://github.com/Itseez/opencv_extra/tree/master/testdata/cv/dpm/
+Tras mucho rabiar con `opencv/samples/c/latentsvmdetect.cpp` (segmentation faults), descubrí que los modelos están de alguna manera malos, ya que sí funciona con el modelo de `cat.xml` que está en la misma carpeta. Yo probé los modelos `person.xml` y `chairs.xml` que están acá: https://github.com/Itseez/opencv_extra/tree/master/testdata/cv/dpm/ pero resulta que esos son para cascadas...porque eso es para la 3.1, en donde al parecer todavía no está (o no va a estar) el detector basado en dpm latentsvm. Los modelos que sirven están en https://github.com/Itseez/opencv_extra/tree/2.4.12.x-prep/testdata/cv/latentsvmdetector , que corresponde a la 2.4. 
+Yo probé con los modelos VOC2010 del trabajo original v5, encontrados acá: https://github.com/rbgirshick/voc-dpm
+y los convertí con el programa que encontré acá https://github.com/amc-nu/Latent-SVM-MAT2XML-Converter. De cualquier manera, andan muy lento, tardando varios segundos para encontrar la persona, con muchos falsos positivos.
+
+Offtopic1: ¿Cómo se hace para debuggear adentro de la biblioteca? Por que el eclipse no podía entrar..
+
+Offtopic2: Interesante al instalar las bibliotecas a mano: [checkinstall](http://askubuntu.com/questions/87111/if-i-build-a-package-from-source-how-can-i-uninstall-or-remove-completely)
