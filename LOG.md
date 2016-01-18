@@ -84,3 +84,8 @@ De haarcascade_lowerbody.xml:
    image resolutions 
 
 Igual revisar para ver si se está usando bien el detector - tamaños de imagen de entrada y otros parámetros..
+
+***
+
+**2015/01/18 - Pablo**
+Tras mucho rabiar con `opencv/samples/c/latentsvmdetect.cpp` (segmentation faults), descubrí que los modelos están de alguna manera malos, ya que sí funciona con el modelo de `cat.xml` que está en la misma carpeta. Yo probé los modelos `person.xml` y `chairs.xml` que están acá: https://github.com/Itseez/opencv_extra/tree/master/testdata/cv/dpm/
