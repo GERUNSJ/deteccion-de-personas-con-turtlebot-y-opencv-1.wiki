@@ -95,3 +95,10 @@ y los convertí con el programa que encontré acá https://github.com/amc-nu/Lat
 Offtopic1: ¿Cómo se hace para debuggear adentro de la biblioteca? Por que el eclipse no podía entrar..
 
 Offtopic2: Interesante al instalar las bibliotecas a mano: [checkinstall](http://askubuntu.com/questions/87111/if-i-build-a-package-from-source-how-can-i-uninstall-or-remove-completely)
+
+
+***
+
+
+**2015/01/21 - Pablo**
+Comienzo milestone Sistema de pruebas
