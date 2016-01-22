@@ -101,4 +101,4 @@ Offtopic2: Interesante al instalar las bibliotecas a mano: [checkinstall](http:/
 
 
 **2015/01/21 - Pablo**
-Comienzo milestone Sistema de pruebas
+Comienzo milestone [Sistema de pruebas](https://github.com/GERUNSJ/dp_opencv/milestones/Sistema%20de%20pruebas)
