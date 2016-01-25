@@ -102,3 +102,13 @@ Offtopic2: Interesante al instalar las bibliotecas a mano: [checkinstall](http:/
 
 **2015/01/21 - Pablo**
 Comienzo milestone [Sistema de pruebas](https://github.com/GERUNSJ/dp_opencv/milestones/Sistema%20de%20pruebas)
+
+***
+
+
+**2015/01/22 - Pablo**
+Estuve leyendo de clases en C++. Podríamos hacer una clase detectora que configuremos para cada test.
+***
+
+**2015/01/24 - Pablo**
+Comencé rama general, con el programa general. Lee archivos de una carpeta, crea un csv y guarda info.
