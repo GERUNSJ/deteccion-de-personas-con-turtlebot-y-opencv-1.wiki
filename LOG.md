@@ -119,3 +119,10 @@ Comencé rama general, con el programa general. Lee archivos de una carpeta, cre
 
 **2015/01/25 - Pablo**
 El formato y su función de guardar (operador<<) están ahora aparte. 
+
+
+***
+
+**2015/01/26 - Pablo**
+Empecé boceto de detectores...no sé como podríamos hacer para automatizar un poco las pruebas y no andar compilando y recompilando. Podríamos usar http://www.boost.org/doc/libs/1_36_0/doc/html/program_options.html ..o ifs de parámetros, pero es complicado de mantener..
+Luego podemos llamar con batch de consola.
