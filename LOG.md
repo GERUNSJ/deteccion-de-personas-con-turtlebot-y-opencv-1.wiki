@@ -108,7 +108,14 @@ Comienzo milestone [Sistema de pruebas](https://github.com/GERUNSJ/dp_opencv/mil
 
 **2015/01/22 - Pablo**
 Estuve leyendo de clases en C++. Podríamos hacer una clase detectora que configuremos para cada test.
+
 ***
 
 **2015/01/24 - Pablo**
 Comencé rama general, con el programa general. Lee archivos de una carpeta, crea un csv y guarda info.
+
+
+***
+
+**2015/01/25 - Pablo**
+El formato y su función de guardar (operador<<) están ahora aparte. 
