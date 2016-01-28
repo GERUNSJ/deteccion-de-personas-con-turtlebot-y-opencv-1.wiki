@@ -133,3 +133,9 @@ Luego podemos llamar con batch de consola.
 **2015/01/27 - Pablo**
 Empecé y termine la clase abstracta Detector, clase abstracta desde donde podemos derivar los otros detectores. A modo de ejemplo, la clase DetectorDummy, a la cual le falta una función detectar.
 **PD: falta una verificación de argumentos en casi todos lados. Ver también de como usar los errores.**
+
+
+***
+
+**2015/01/28 - Pablo**
+Implementada una función detectar que no hace nada. Con esto considero que está terminado el programa general https://github.com/GERUNSJ/dp_opencv/issues/6 . 
