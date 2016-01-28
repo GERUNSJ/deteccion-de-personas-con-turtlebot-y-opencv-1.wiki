@@ -92,7 +92,7 @@ Tras mucho rabiar con `opencv/samples/c/latentsvmdetect.cpp` (segmentation fault
 Yo probé con los modelos VOC2010 del trabajo original v5, encontrados acá: https://github.com/rbgirshick/voc-dpm
 y los convertí con el programa que encontré acá https://github.com/amc-nu/Latent-SVM-MAT2XML-Converter. De cualquier manera, andan muy lento, tardando varios segundos para encontrar la persona, con muchos falsos positivos.
 
-Offtopic1: ¿Cómo se hace para debuggear adentro de la biblioteca? Por que el eclipse no podía entrar..
+Offtopic1: **¿Cómo se hace para debuggear adentro de la biblioteca? Por que el eclipse no podía entrar..**
 
 Offtopic2: Interesante al instalar las bibliotecas a mano: [checkinstall](http://askubuntu.com/questions/87111/if-i-build-a-package-from-source-how-can-i-uninstall-or-remove-completely)
 
