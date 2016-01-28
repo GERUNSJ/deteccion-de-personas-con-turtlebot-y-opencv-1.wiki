@@ -126,3 +126,10 @@ El formato y su función de guardar (operador<<) están ahora aparte.
 **2015/01/26 - Pablo**
 Empecé boceto de detectores...no sé como podríamos hacer para automatizar un poco las pruebas y no andar compilando y recompilando. Podríamos usar http://www.boost.org/doc/libs/1_36_0/doc/html/program_options.html ..o ifs de parámetros, pero es complicado de mantener..
 Luego podemos llamar con batch de consola.
+
+
+***
+
+**2015/01/27 - Pablo**
+Empecé y termine la clase abstracta Detector, clase abstracta desde donde podemos derivar los otros detectores. A modo de ejemplo, la clase DetectorDummy, a la cual le falta una función detectar.
+**PD: falta una verificación de argumentos en casi todos lados. Ver también de como usar los errores.**
