@@ -139,3 +139,14 @@ Empecé y termine la clase abstracta Detector, clase abstracta desde donde podem
 
 **2015/01/28 - Pablo**
 Implementada una función detectar que no hace nada. Con esto considero que está terminado el programa general https://github.com/GERUNSJ/dp_opencv/issues/6 . 
+
+
+***
+
+**2015/02/01 - Pablo**
+Terminado el extractor manual. Cierro #4. 
+
+Problemas:
+* Crashea al seleccionar pixeles afuera de la imagen.
+* Qué hacemos con las imágenes que no tienen personas? No marcamos nada?
+https://github.com/GERUNSJ/dp_opencv/issues/6 . 
