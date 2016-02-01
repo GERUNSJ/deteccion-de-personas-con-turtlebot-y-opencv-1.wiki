@@ -149,4 +149,3 @@ Terminado el extractor manual. Cierro #4.
 Problemas:
 * Crashea al seleccionar pixeles afuera de la imagen.
 * Qué hacemos con las imágenes que no tienen personas? No marcamos nada?
-https://github.com/GERUNSJ/dp_opencv/issues/6 . 
