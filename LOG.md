@@ -155,3 +155,9 @@ Problemas:
 
 **2015/02/02 - Pablo**
 Comienzo detector_hog.
+
+
+***
+
+**2015/02/03 - Pablo**
+Termino detector HOG, cierro #11. Ahora el programa también muestra el progreso del proceso. Añadido el argumento bool mostrar_detecciones. Comienzo otro
