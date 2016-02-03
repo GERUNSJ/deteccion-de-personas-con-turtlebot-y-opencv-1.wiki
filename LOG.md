@@ -149,3 +149,9 @@ Terminado el extractor manual. Cierro #4.
 Problemas:
 * Crashea al seleccionar pixeles afuera de la imagen.
 * Qué hacemos con las imágenes que no tienen personas? No marcamos nada?
+
+
+***
+
+**2015/02/02 - Pablo**
+Comienzo detector_hog.
