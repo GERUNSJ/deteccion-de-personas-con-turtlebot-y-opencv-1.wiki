@@ -175,6 +175,7 @@ Leído un poco de las formas de evaluar los resultados. No logro entender el fun
 Comienzo con resultados. detecciones multiples...quien las elimina? resultados o detector? ..Creo que es responsabilidad del detector. Hay que agregarselo a HOG entonces.
 
 Avancé con los resultados. Estamos en el mismo repositorio, así que hay que configurar el IDE para que no compile dp_opencv y sí dp_resultados. También se puede cambiar el nombre del ejecutable que genera, en las opciones de Build. En Eclipse, es cuestión de crear una nueva Build configuration, en mi caso, R_DEBUG, y crea una nueva carpeta.
+http://stackoverflow.com/a/19171230. [Acá](http://stackoverflow.com/questions/2617414/project-with-multiple-binaries-in-eclipse-cdt) dicen de ver Git submodules. 
 
 Tuve un problema al usar el [range-based for](http://en.cppreference.com/w/cpp/language/range-for) con `auto`, ya que la variable se estaba pasando por valor y no por referencia, y por ende no modificaba los elementos del vector:
 ```cpp
@@ -186,3 +187,4 @@ for( auto& f : frames )	// Range-based for. Atento al & para pasar por referenci
 		f.falsos_negativos = f.reales.size();
 	}
 ```
+Decidí leer los archivos con fscanf, a lo c. No veo porque recomiendan no hacerlo. REVISAR.
