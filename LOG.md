@@ -161,3 +161,8 @@ Comienzo detector_hog.
 
 **2015/02/03 - Pablo**
 Termino detector HOG, cierro #11. Ahora el programa también muestra el progreso del proceso. Añadido el argumento bool mostrar_detecciones. Comienzo otro
+
+***
+
+**2015/02/08 - Pablo**
+Leído un poco de las formas de evaluar los resultados. No logro entender el funcionamiento de las curvas ROC o DET. Ahora un poco...pero...qué parámetros podemos variar en nuestros detectores???? Muy poco..
