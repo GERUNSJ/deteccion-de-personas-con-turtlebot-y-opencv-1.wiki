@@ -74,6 +74,7 @@ De haarcascade_lowerbody.xml:
    Sideviews are trickier and it makes a lot of sense to include additional
    modalities for their detection, e.g. motion information. I recommend
    Viola and Jones' ICCV 2003 paper if this further interests you.
+
 2. dont expect these detectors to be as accurate as a frontal face detector.
    A frontal face as a pattern is pretty distinct with respect to other
    patterns occuring in the world (i.e. image "background"). This is not so
@@ -160,9 +161,15 @@ Comienzo detector_hog.
 ***
 
 **2015/02/03 - Pablo**
-Termino detector HOG, cierro #11. Ahora el programa también muestra el progreso del proceso. Añadido el argumento bool mostrar_detecciones. Comienzo otro
+Termino detector HOG, cierro #11. Ahora el programa también muestra el progreso del proceso. Añadido el argumento bool mostrar_detecciones. ~~Comienzo otro~~
 
 ***
 
 **2015/02/08 - Pablo**
 Leído un poco de las formas de evaluar los resultados. No logro entender el funcionamiento de las curvas ROC o DET. Ahora un poco...pero...qué parámetros podemos variar en nuestros detectores???? Muy poco..
+
+
+***
+
+**2015/02/09 - Pablo**
+Comienzo con resultados. detecciones multiples...quien las elimina? resultados o detector? ..Creo que es responsabilidad del detector. Hay que agregarselo a HOG entonces.
