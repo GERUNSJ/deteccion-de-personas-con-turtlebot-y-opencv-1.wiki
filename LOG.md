@@ -177,7 +177,7 @@ Comienzo con resultados. detecciones multiples...quien las elimina? resultados o
 Avancé con los resultados. Estamos en el mismo repositorio, así que hay que configurar el IDE para que no compile dp_opencv y sí dp_resultados. También se puede cambiar el nombre del ejecutable que genera, en las opciones de Build. En Eclipse, es cuestión de crear una nueva Build configuration, en mi caso, R_DEBUG, y crea una nueva carpeta.
 
 Tuve un problema al usar el [range-based for](http://en.cppreference.com/w/cpp/language/range-for) con `auto`, ya que la variable se estaba pasando por valor y no por referencia, y por ende no modificaba los elementos del vector:
-```c_cpp
+```cpp
 for( auto& f : frames )	// Range-based for. Atento al & para pasar por referencia.
 	{
 		//...
