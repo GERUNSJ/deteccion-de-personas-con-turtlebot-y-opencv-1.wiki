@@ -6,7 +6,8 @@ Las características de cada imagen, con las coordenadas de cada persona conteni
 
 
 ### Comparación ###
-Para que el cuadro *real* que contiene a una persona y el cuadro *estimado* sean considerados iguales
+Para que el cuadro *real* que contiene a una persona y el cuadro *estimado* sean considerados iguales:
+
 1. La distancia euclídea entre centros debe ser menor a una proporción P_RADIO del ancho del cuadro. Consideramos que el ancho es por sí mismo una medida representativa suficiente de la medición, sin necesidad de incluir la altura. La altura es tenida en cuenta en el punto 3. 
 2. La diferencia de anchos **relativa** al ancho real debe ser menor a P_ANCHO.
 3.La diferencia de alturas **relativa** a la altura real debe ser menor a P_ALTO.
