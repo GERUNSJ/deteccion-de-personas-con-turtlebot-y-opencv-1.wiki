@@ -211,4 +211,4 @@ bool operator==(const struct_resultados& real, const struct_resultados& est)
 	return false;
 }
 ```
-Arreglé la contabilidad de los falsos negativos. *FALTA* agregar alguna medida de la bondad de la detección.
+Arreglé la contabilidad de los falsos negativos. **FALTA** agregar alguna medida de la bondad de la detección.
