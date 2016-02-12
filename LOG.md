@@ -193,16 +193,22 @@ Decidí leer los archivos con fscanf, a lo c. No veo porque recomiendan no hacer
 ***
 
 **2015/02/11 - Pablo**
-Añadí comentarios a dp_opencv. Usé la función `sort`, muy interesante. 
+Añadí comentarios a _dp_opencv_. Usé la función `sort`, muy interesante. 
 
-dp_resultados ya escribe resultados. Cambié la comparación. Ahora para considerar dos cuadros como iguales:
+_dp_resultados_ ya escribe resultados. Cambié la comparación. Ahora para considerar dos cuadros como iguales:
 1. La distancia euclídea entre centros debe ser menor a una proporción P_RADIO del ancho del cuadro.
 2. La diferencia de anchos *relativa* al ancho real debe ser menor a P_ANCHO.
 3. La diferencia de alturas *relativa* a la altura real debe ser menor a P_ALTO.
 ```cpp
+// Importante el orden de los operadores..
+bool operator==(const struct_resultados& real, const struct_resultados& est)
+{
 	float distancia = sqrt( powf((real.centro_x-est.centro_x),2) + powf((real.centro_y-est.centro_y),2) );
 	if( distancia < P_RADIO*real.ancho )
 		if( abs(est.ancho - real.ancho)/real.ancho  <  P_ANCHO )	// est.ancho < P_ANCHO*real.ancho
 			if( abs(est.alto - real.alto)/real.alto  <  P_ALTO )
+				return true;
+	return false;
+}
 ```
 Arreglé la contabilidad de los falsos negativos. *FALTA* agregar alguna medida de la bondad de la detección.
