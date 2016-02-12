@@ -196,6 +196,7 @@ Decidí leer los archivos con fscanf, a lo c. No veo porque recomiendan no hacer
 Añadí comentarios a _dp_opencv_. Usé la función `sort`, muy interesante. 
 
 _dp_resultados_ ya escribe resultados. Cambié la comparación. Ahora para considerar dos cuadros como iguales:
+
 1. La distancia euclídea entre centros debe ser menor a una proporción P_RADIO del ancho del cuadro.
 2. La diferencia de anchos *relativa* al ancho real debe ser menor a P_ANCHO.
 3. La diferencia de alturas *relativa* a la altura real debe ser menor a P_ALTO.
