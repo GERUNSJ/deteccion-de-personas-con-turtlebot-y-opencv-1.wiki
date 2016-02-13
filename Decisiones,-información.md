@@ -25,7 +25,7 @@ bool operator==(const struct_resultados& real, const struct_resultados& est)
 				return true;
 	return false;
 }
-
+```
 
 ## Evaluación ## 
 **Tasa de equivocación**(miss rate) = falsos_negativos / (falsos_negativos + verdaderos_positivos)
