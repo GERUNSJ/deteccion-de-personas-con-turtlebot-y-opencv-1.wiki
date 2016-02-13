@@ -5,7 +5,7 @@ Las características de cada imagen, con las coordenadas de cada persona conteni
 >1;02;8;Sí;280;10;10;10;30;100;10;100;30
 
 
-### Comparación ###
+## Comparación ##
 Para que el cuadro *real* que contiene a una persona y el cuadro *estimado* sean considerados iguales:
 
 1. La distancia euclídea entre centros debe ser menor a una proporción P_RADIO del ancho del cuadro. Consideramos que el ancho es por sí mismo una medida representativa suficiente de la medición, sin necesidad de incluir la altura. La altura es tenida en cuenta en el punto 3. 
@@ -25,3 +25,10 @@ bool operator==(const struct_resultados& real, const struct_resultados& est)
 				return true;
 	return false;
 }
+
+
+## Evaluación ## 
+**Tasa de equivocación**(miss rate) = falsos_negativos / (falsos_negativos + verdaderos_positivos)
+**Falsos positivos por ventana**(FPPW) = falsos_positivos / n_imagenes_evaluadas
+
+Podemos usar como medida 100* tasa de equivocación / FPPW
