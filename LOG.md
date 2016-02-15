@@ -213,3 +213,46 @@ bool operator==(const struct_resultados& real, const struct_resultados& est)
 }
 ```
 Arreglé la contabilidad de los falsos negativos. **FALTA** agregar alguna medida de la bondad de la detección.
+
+
+***
+
+**2015/02/13 - Pablo**
+Más de resultados. Agrego FPPW (falsos positivos por ventana) - promedio. 100*Miss rate / FPPW nos puede servir como medida general.
+
+**Tasa de equivocación**(miss rate) = falsos_negativos / (falsos_negativos + verdaderos_positivos)
+**Falsos positivos por ventana**(FPPW) = falsos_positivos / n_imagenes_evaluadas
+
+Podemos usar como medida **100* tasa de equivocación / FPPW**
+
+Cerré #7.
+
+
+***
+
+**2015/02/14 - Pablo**
+Instalé el Matlab para hacer pruebas rápidas. Necesité para que ande el paquete `matlab-support`.
+
+***
+
+**2015/02/15 - Pablo**
+Empecé rama Matlab para pruebas. Probé la idea de los gradientes, con imagenes de 16 con niveles ajustados (histograma expandido/normalizado a mano en Krita, que soporta 16 bits). De esas imagenes saqué a la persona y a la caja, como muestras.
+
+* El gradiente horizontal basta, ya que es en el plano horizontal adonde ocurren las mayores variaciones en la "textura" que queremos ver en la persona. Usé filtro [-1,0,1]. Debe almacenarse en int16 y no uint16 para el signo. Luego en opencv hay que ver qué hay y cómo normaliza o satura.
+* Para cuantificar los valores de gradiente sirve un histograma de la imagen de gradientes. Lo terminé haciendo a mano, histogram me devolvía bins unitarios pero desde y hasta el último valor. Se puede seguir probando.
+* Luego analizar la varianza o desviación (**diferencia???**) del histograma positivo o negativo. Una desviación chica implica que el gradiente tiende a constante, y por ende es una cara plana. Una desviación grande implica variaciones más interesantes. Si no discriminamos entre positivo y negativo podemos llegar a confundir, ya que dos caras planas en esquina, por ej, darían dos lóbulos grandes pero espaciados (uno negativo y uno positivo), con varianza grande.
+
+Probar script2 en carpeta matlab. Ojo, tarda rato por los 16 bits.
+
+```
+>> script2 % Imagen10 depth 16 bits
+Elapsed time is 60.069163 seconds.
+Caja:
+POS	media = 27.993225 	 std = 2278.691140
+NEG	media = -27.993225 	 std = 2527.065831	 std_mean = 2402.878485Elapsed time is 58.997367 seconds.
+Tipo:
+POS	media = 109.603607 	 std = 11119.902621
+NEG	media = -109.603607 	 std = 11280.516330	 std_mean = 11200.209475
+```
+
+Como prueba de concepto. Habría que verificar con más imagenes y objetos. **TO DO**: ver como queda en 8 bits luego de ajustado el histograma. Luego ver como implementar en opencv 8 bits. 
