@@ -231,6 +231,8 @@ Cerré #7.
 ***
 
 **2015/02/14 - Pablo**
+Estuve viendo cómo registrar/alinear las imagenes depth y rgb. Al parecer deberíamos calibrar las 2 cámaras como arreglo estéreo, usando el visible de la cámara infrarroja. 
+http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration
 Instalé el Matlab para hacer pruebas rápidas. Necesité para que ande el paquete `matlab-support`.
 
 ***
