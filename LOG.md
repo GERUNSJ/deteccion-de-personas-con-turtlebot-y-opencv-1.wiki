@@ -249,7 +249,8 @@ Probar script2 en carpeta matlab. Ojo, tarda rato por los 16 bits.
 Elapsed time is 60.069163 seconds.
 Caja:
 POS	media = 27.993225 	 std = 2278.691140
-NEG	media = -27.993225 	 std = 2527.065831	 std_mean = 2402.878485Elapsed time is 58.997367 seconds.
+NEG	media = -27.993225 	 std = 2527.065831	 std_mean = 2402.878485
+Elapsed time is 58.997367 seconds.
 Tipo:
 POS	media = 109.603607 	 std = 11119.902621
 NEG	media = -109.603607 	 std = 11280.516330	 std_mean = 11200.209475
