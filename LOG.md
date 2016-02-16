@@ -246,7 +246,7 @@ Empecé rama Matlab para pruebas. Probé la idea de los gradientes, con imagenes
 
 Probar script2 en carpeta matlab. Ojo, tarda rato por los 16 bits.
 
-```
+```matlab
 >> script2 % Imagen10 depth 16 bits
 Elapsed time is 60.069163 seconds.
 Caja:
@@ -259,3 +259,21 @@ NEG	media = -109.603607 	 std = 11280.516330	 std_mean = 11200.209475
 ```
 
 Como prueba de concepto. Habría que verificar con más imagenes y objetos. **TO DO**: ver como queda en 8 bits luego de ajustado el histograma. Luego ver como implementar en opencv 8 bits. 
+
+
+
+***
+
+**2015/02/16 - Pablo**
+En 8 bits (las mismas imagnes ajustadas) la relación sigue siendo más o menos la misma.
+```matlab
+>> script3 % 8 bits
+Elapsed time is 0.237928 seconds.
+Caja:
+POS	media = 26.984375 	 std = 222.333788
+NEG	media = -26.984375 	 std = 294.254218	 std_mean = 258.294003
+Elapsed time is 0.259820 seconds.
+Tipo:
+POS	media = 99.242188 	 std = 1094.869954
+NEG	media = -99.242188 	 std = 986.160888	 std_mean = 1040.515421
+```
