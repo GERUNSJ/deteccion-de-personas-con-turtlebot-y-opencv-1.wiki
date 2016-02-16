@@ -246,7 +246,7 @@ Empecé rama Matlab para pruebas. Probé la idea de los gradientes, con imagenes
 
 Probar script2 en carpeta matlab. Ojo, tarda rato por los 16 bits.
 
-```matlab
+```
 >> script2 % Imagen10 depth 16 bits
 Elapsed time is 60.069163 seconds.
 Caja:
@@ -266,7 +266,7 @@ Como prueba de concepto. Habría que verificar con más imagenes y objetos. **TO
 
 **2015/02/16 - Pablo**
 En 8 bits (las mismas imagnes ajustadas) la relación sigue siendo más o menos la misma.
-```matlab
+```
 >> script3 % 8 bits
 Elapsed time is 0.237928 seconds.
 Caja:
