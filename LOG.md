@@ -301,3 +301,9 @@ Estuve probando con `findContours` y `drawContours`, ver ejemplo contours2.cpp, 
 Nótese que eliminar a todos los que tienen agujeros implicaría también eliminar al tipo.
 
 Error del día: popear cosas de un vector al recorrerlo en un for clásico. Al popear, me salto un elemento! Hay que hacer a mano un incremento condicional del índice, y no usar el del for. O copiar a un arreglo nuevo.
+
+
+***
+
+**2015/02/17 - Pablo**
+Comienzo un detector basado en lo que habíamos trabajado en la versión anterior. Descubro nuevamente que calcHist sólo funciona con imagens de 8 bits, por lo que segmentar con la de 16 sólo se podría hacer si construimos el histograma a mano. Así que reuso lo que habíamos programado la otra vez, quedará así en 8 bits por lo pronto. 
