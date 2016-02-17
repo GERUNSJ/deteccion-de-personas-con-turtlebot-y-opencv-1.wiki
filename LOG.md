@@ -298,5 +298,6 @@ Estuve probando con `findContours` y `drawContours`, ver ejemplo contours2.cpp, 
         }
 ```
 ![bordes](http://i65.tinypic.com/egydqq.jpg)
+Nótese que eliminar a todos los que tienen agujeros implicaría también eliminar al tipo.
 
 Error del día: popear cosas de un vector al recorrerlo en un for clásico. Al popear, me salto un elemento! Hay que hacer a mano un incremento condicional del índice, y no usar el del for. O copiar a un arreglo nuevo.
