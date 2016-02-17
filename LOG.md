@@ -277,3 +277,25 @@ Tipo:
 POS	media = 99.242188 	 std = 1094.869954
 NEG	media = -99.242188 	 std = 986.160888	 std_mean = 1040.515421
 ```
+
+Estuve probando con `findContours` y `drawContours`, ver ejemplo contours2.cpp, con las imagenes de profundidad. Nos podría ayudar a borrar el fondo, por ejemplo, que tiene muchos agujeros. Basicamente, borrar todo lo que tenga agujeros, suponiendo que no son personas. Sin embargo así nomás con eso no es suficiente, y tampoco hacerlo luego de buscar bordes con sobel (magnitud). Pero podemos hacerlo luego de segmentar con el histograma, para filtrar segmentos. 
+```cpp
+        for(int i = 0 ; i < hierarchy.size() ; i++)
+        {
+        	if( hierarchy[i][3] >= 0)
+        	{
+        		drawContours(antes, contours, i, Scalar(0,0,255), 2,8);
+        		imshow("antes", antes);
+        	}
+        	else
+        	{
+        		hierarchyfiltrados.push_back(hierarchy.at(i));
+        		contoursfiltrados.push_back(contours.at(i));
+        		drawContours(antes, contours, i, Scalar(0,255,0), 2,8);
+        		imshow("antes", antes);
+        	}
+
+        }
+```
+
+Error del día: popear cosas de un vector al recorrerlo en un for clásico. Al popear, me salto un elemento! Hay que hacer a mano un incremento condicional del índice, y no usar el del for. O copiar a un arreglo nuevo.
