@@ -306,4 +306,15 @@ Error del día: popear cosas de un vector al recorrerlo en un for clásico. Al p
 ***
 
 **2015/02/17 - Pablo**
-Comienzo un detector basado en lo que habíamos trabajado en la versión anterior. Descubro nuevamente que calcHist sólo funciona con imagens de 8 bits, por lo que segmentar con la de 16 sólo se podría hacer si construimos el histograma a mano. Así que reuso lo que habíamos programado la otra vez, quedará así en 8 bits por lo pronto. 
+Comienzo un detector basado en lo que habíamos trabajado en la versión anterior. Descubro nuevamente que calcHist sólo funciona con imagens de 8 bits, por lo que segmentar con la de 16 sólo se podría hacer si construimos el histograma a mano. Así que reuso lo que habíamos programado la otra vez, quedará así en 8 bits por lo pronto.
+
+Comienzo rama detector1. Pasé todo lo que habíamos progamado antes a aux.hpp y aux.cpp. Idea:
+- Apertura para eliminar ruidos. 
+- Cierre para cerrar posibles agujeritos chicos en la persona.
+- Filtrado por contornos, eliminar si tiene agujeros
+- Filtrado por relación de aspecto de un rectangulo contenedor
+- Filtrado por dispersión del gradiente, en cada predetección
+
+Necesitamos una clase contenedora (Predeteccion) donde vamos guardando cada posible objeto, y luego filtrando.
+
+Por lo pronto segmenta. Es importante que determinemos una cantidad fija de `suavizar_histograma`..mucho junta todo y poco separa mucho. Además podemos descartar los primeros segmentos (los más cercanos a la cámara), pero la cantidad a descartar depende de cuan segmentado esté. 
