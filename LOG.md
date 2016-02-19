@@ -318,3 +318,9 @@ Comienzo rama detector1. Pasé todo lo que habíamos progamado antes a aux.hpp y
 Necesitamos una clase contenedora (Predeteccion) donde vamos guardando cada posible objeto, y luego filtrando.
 
 Por lo pronto segmenta. Es importante que determinemos una cantidad fija de `suavizar_histograma`..mucho junta todo y poco separa mucho. Además podemos descartar los primeros segmentos (los más cercanos a la cámara), pero la cantidad a descartar depende de cuan segmentado esté. 
+
+***
+
+**2016/01/18 - Pablo**
+La apertura borra ruido pero igual siguen habiendo muchos puntos sueltos, sobre todo en las imagenes lejanas. Extraeremos los contornos como `Rect` desde `boundingRect` nomás, porque la extracción correcta (o sea sólo lo que encierra el contorno) significaría un fillpoly y máscaras, y creo que es demasiado procesamiento. 
+Hubiese estado bueno jugar con blobs http://www.learnopencv.com/blob-detection-using-opencv-python-c/ , pero se va a hacer eterno.
