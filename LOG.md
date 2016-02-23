@@ -394,7 +394,7 @@ Hasta ahora está guardado todo eso como información de predetección, hay que 
 
 **2016/01/23 - Pablo**
 Sigo con detector1.
-Estuve buscando cómo transformar medidas en la imagen a medidas reales. No saqué casi nada en claro, pero encontré algo que al parecer funciona. De [aquí](https://en.wikipedia.org/wiki/3D_projection#Perspective_projection) saqué que (sin embargo, invirtiendo tamaño real y proyectado):
+Estuve buscando cómo transformar medidas en la imagen a medidas reales. No saqué casi nada en claro, pero encontré algo que al parecer funciona. De [aquí](https://en.wikipedia.org/wiki/3D_projection#Perspective_projection) saqué que:
 
 > Tamaño en imagen = Tamaño real [m] * distancia focal / distancia al objeto [m]
 
