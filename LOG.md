@@ -398,8 +398,8 @@ Estuve buscando cómo transformar medidas en la imagen a medidas reales. No saqu
 
 > Tamaño en imagen = Tamaño real [m] * distancia focal / distancia al objeto [m]
 
-Sorprendentemente el resultado da en pixeles, bastante similar al medido en las imagenes. La distancia focal es extraída directamente de la imagen de profundiad de 16 bits, (que está guardada en formato de OpenNI)[http://www.ros.org/reps/rep-0118.html], donde cada pixel tiene el valor de la profundidad real en mm. La distancia focal usada (es aproximadamente 580 para la cámara infrarroja)[http://wiki.ros.org/kinect_calibration/technical] , aunque tendríamos que ver si está guardada en el topic `camera_info` de ROS. 
+Sorprendentemente el resultado da en pixeles, bastante similar al medido en las imagenes. La distancia focal es extraída directamente de la imagen de profundiad de 16 bits, [que está guardada en formato de OpenNI](http://www.ros.org/reps/rep-0118.html), donde cada pixel tiene el valor de la profundidad real en mm. La distancia focal usada [es aproximadamente 580 para la cámara infrarroja)](http://wiki.ros.org/kinect_calibration/technical) , aunque tendríamos que ver si está guardada en el topic `camera_info` de ROS. 
 
-Según (nuestro código de guardar imágenes)[https://github.com/GERUNSJ/guardar_imagenes_turtlebot/blob/master/src/guardar_imagenes/guardar_imagenes.cpp], las de profundidad que tenemos son de `/camera/depth_registered/image_raw`, por lo cuál las imágenes de profundidad y color deberían estar alineadas. No lo están - tal vez tengamos que hacer una calibración con las dos cámaras...tal vez.
+Según [nuestro código de guardar imágenes](https://github.com/GERUNSJ/guardar_imagenes_turtlebot/blob/master/src/guardar_imagenes/guardar_imagenes.cpp), las de profundidad que tenemos son de `/camera/depth_registered/image_raw`, por lo cuál las imágenes de profundidad y color deberían estar alineadas. No lo están - tal vez tengamos que hacer una calibración con las dos cámaras...tal vez.
 
 
