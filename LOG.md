@@ -327,7 +327,8 @@ Hubiese estado bueno jugar con blobs http://www.learnopencv.com/blob-detection-u
 ***
 
 **2016/01/22, 21 - Pablo**
-Trabajando en el detector1, me pasó que el método `copyTo(destino,máscara)` no eliminaba lo que había en el destino. Supongo que es a lo que se refiere con > While m.copyTo(m); works flawlessly, the function does not handle the case of a partial overlap between the source and the destination matrices.
+Trabajando en el detector1, me pasó que el método `copyTo(destino,máscara)` no eliminaba lo que había en el destino. Supongo que es a lo que se refiere con 
+> While m.copyTo(m); works flawlessly, the function does not handle the case of a partial overlap between the source and the destination matrices.
 Así que tuve que limpiar el destino antes. No encontré como limpiar. El método `release()` a las matrices las destruía y luego tenía errores al usarlas. Terminé asignándoles una matriz nula de 1x1.
 
 ```cpp
