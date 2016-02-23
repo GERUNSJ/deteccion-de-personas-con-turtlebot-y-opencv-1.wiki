@@ -324,6 +324,8 @@ Por lo pronto segmenta. Es importante que determinemos una cantidad fija de `sua
 **2016/01/18 - Pablo**
 La apertura borra ruido pero igual siguen habiendo muchos puntos sueltos, sobre todo en las imagenes lejanas. Extraeremos los contornos como `Rect` desde `boundingRect` nomás, porque la extracción correcta (o sea sólo lo que encierra el contorno) significaría un fillpoly y máscaras, y creo que es demasiado procesamiento. 
 Hubiese estado bueno jugar con blobs http://www.learnopencv.com/blob-detection-using-opencv-python-c/ , pero se va a hacer eterno...
+
+
 ***
 
 **2016/01/22, 21 - Pablo**
@@ -386,4 +388,18 @@ public:
 ```
 
 Hasta ahora está guardado todo eso como información de predetección, hay que ver qué nos sirve y cómo. **La apertura y el cierre están deformando bastante las máscaras.**
+
+
+***
+
+**2016/01/23 - Pablo**
+Sigo con detector1.
+Estuve buscando cómo transformar medidas en la imagen a medidas reales. No saqué casi nada en claro, pero encontré algo que al parecer funciona. De [aquí](https://en.wikipedia.org/wiki/3D_projection#Perspective_projection) saqué que (sin embargo, invirtiendo tamaño real y proyectado):
+
+> Tamaño en imagen = Tamaño real [m] * distancia focal / distancia al objeto [m]
+
+Sorprendentemente el resultado da en pixeles, bastante similar al medido en las imagenes. La distancia focal es extraída directamente de la imagen de profundiad de 16 bits, (que está guardada en formato de OpenNI)[http://www.ros.org/reps/rep-0118.html], donde cada pixel tiene el valor de la profundidad real en mm. La distancia focal usada (es aproximadamente 580 para la cámara infrarroja)[http://wiki.ros.org/kinect_calibration/technical] , aunque tendríamos que ver si está guardada en el topic `camera_info` de ROS. 
+
+Según (nuestro código de guardar imágenes)[https://github.com/GERUNSJ/guardar_imagenes_turtlebot/blob/master/src/guardar_imagenes/guardar_imagenes.cpp], las de profundidad que tenemos son de `/camera/depth_registered/image_raw`, por lo cuál las imágenes de profundidad y color deberían estar alineadas. No lo están - tal vez tengamos que hacer una calibración con las dos cámaras...tal vez.
+
 
