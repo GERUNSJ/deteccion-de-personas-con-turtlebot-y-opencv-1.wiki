@@ -321,14 +321,14 @@ Por lo pronto segmenta. Es importante que determinemos una cantidad fija de `sua
 
 ***
 
-**2016/01/18 - Pablo**
+**2016/02/18 - Pablo**
 La apertura borra ruido pero igual siguen habiendo muchos puntos sueltos, sobre todo en las imagenes lejanas. Extraeremos los contornos como `Rect` desde `boundingRect` nomás, porque la extracción correcta (o sea sólo lo que encierra el contorno) significaría un fillpoly y máscaras, y creo que es demasiado procesamiento. 
 Hubiese estado bueno jugar con blobs http://www.learnopencv.com/blob-detection-using-opencv-python-c/ , pero se va a hacer eterno...
 
 
 ***
 
-**2016/01/22, 21 - Pablo**
+**2016/02/22, 21 - Pablo**
 Trabajando en el detector1, me pasó que el método `copyTo(destino,máscara)` no eliminaba lo que había en el destino. Supongo que es a lo que se refiere con 
 > While m.copyTo(m); works flawlessly, the function does not handle the case of a partial overlap between the source and the destination matrices.
 
@@ -392,7 +392,7 @@ Hasta ahora está guardado todo eso como información de predetección, hay que 
 
 ***
 
-**2016/01/23 - Pablo**
+**2016/02/23 - Pablo**
 Sigo con detector1.
 Estuve buscando cómo transformar medidas en la imagen a medidas reales. No saqué casi nada en claro, pero encontré algo que al parecer funciona. De [aquí](https://en.wikipedia.org/wiki/3D_projection#Perspective_projection) saqué que:
 
