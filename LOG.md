@@ -403,3 +403,15 @@ Sorprendentemente el resultado da en pixeles, bastante similar al medido en las 
 Según [nuestro código de guardar imágenes](https://github.com/GERUNSJ/guardar_imagenes_turtlebot/blob/master/src/guardar_imagenes/guardar_imagenes.cpp), las de profundidad que tenemos son de `/camera/depth_registered/image_raw`, por lo cuál las imágenes de profundidad y color deberían estar alineadas. No lo están - tal vez tengamos que hacer una calibración con las dos cámaras...tal vez.
 
 
+***
+
+
+**2016/02/24 - Pablo**
+Funciona el chequeo de altura real basado en la profundidad, `es_altura_creible`. Para acceder al valor de la imagen de 16 bits tuve que hacer
+
+```cpp
+ushort valor = i_img_profundidad16.at<ushort>(centro_y,centro_x);
+```
+
+Limpia todos las predetecciones chiquitas, pero siguen vivos grandes trozos de pared / fondo. Sigo ahora con lo del gradiente uniforme/no uniforme...
+
