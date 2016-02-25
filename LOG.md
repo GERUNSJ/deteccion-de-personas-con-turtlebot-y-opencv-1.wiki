@@ -417,3 +417,5 @@ ushort valor = i_img_profundidad16.at<ushort>(centro_y,centro_x);
 
 Limpia todos las predetecciones chiquitas, pero siguen vivos grandes trozos de pared / fondo. Sigo ahora con lo del gradiente uniforme/no uniforme...
 
+Implementado pero las desviaciones de las personas son chicas comparados con las de las paredes. Además en general son chicas. Verificar todo y matlab.
+**TODO:** Ver qué están dando las desviaciones entregadas por `meanStdDev`.
