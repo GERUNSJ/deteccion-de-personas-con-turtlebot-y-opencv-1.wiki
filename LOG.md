@@ -430,7 +430,8 @@ Más pruebas con la desviación. No me acuerdo qué hice. !
 ***
 
 **2016/02/29 , 03/01 - Pablo **
-El profesor nos sugirió usar cosas ya hechas, e intentar con seguidores de esqueleto. 
+
+El profesor nos sugirió usar cosas ya hechas y no dejar de aprovechar la información de profundidad, e intentar con seguidores de esqueleto. 
 
 * Encontramos que OpenNI, o mejor dicho NITE, hacen un muy buen tracking del usuario, pero primero tiene que reconocerlo a partir de una pose determinada. Así las cosas, lo desechamos porque necesita la cooperación del usuario. La información disponible es escasa. Algunos sugieren que las últimas versiones pueden cargar una calibración anteriormente guardada para el usuario en cuestión, pero igual necesitan una calibración inicial
 
@@ -451,4 +452,5 @@ The tracking software implements a particle filter in the x-y plane, and learns 
 
 * Matteo Munaro también está en el equipo de http://openptrack.org/ . Este anduvo bien, pero crasheaba sin mayor aviso. Tal vez con una instalación limpia funcione. Complejo, corre también sobre ROS.
 
+* También probamos la cascada LBP con el modelo de VisionAry, y funcionó **mucho** mejor que las cascadas de opencv.
 
