@@ -452,12 +452,16 @@ https://forum.openframeworks.cc/t/skeleton-tracking-without-calibration-psi-pose
 
 **Conclusión: Lo de guardar un archivo de calibración también ya es viejo. Podríamos intentar hacer andar una versión de OpenNI que no necesite el tracking, pero por fuera de ROS y metiéndonos en OpenNI. No va a andar con el código de openni_tracker de ROS, porque ha sido programado para buscar la pose y con versión vieja. Me parece que meternos en OpenNI no es opción. Además implica dejar OpenCV de lado. Y es pesado en recursos, instalación...y produce mucha información que no es útil para el caso.**
 
+*¿Tiene sentido no usar OpenCV o similar para el trabajo de visión?*
+
 **[Qué es OpenNI, qué es NITE?](https://groups.google.com/forum/#!topic/openni-dev/AoT5mSvw6hk)** - [otro](http://stackoverflow.com/questions/6086981/what-is-the-difference-between-openni-and-openkinect)
 >OpenNI is the entire framework for developing applications using "natural interaction" (gestures and so on). It provides an open source API that can be used for supporting different cameras (such as Kinect and Xtion) and algorithms (for body detection, etc.). Without adequate modules OpenNI doesn't do anything. 
 
 >NITE is just a plugin (also called a module) that works in this framework, developed by PrimeSense. It's proprietary and its sole function is to perform skeleton tracking.
 
 >Someone could write another plugin for skeleton tracking (as Microsoft did for its SDK) and make it run inside OpenNI (making the code implement the right interfaces). But since skeleton tracking isn't trivial an open-source alternative doesn't exist yet (please correct me if I'm wrong). Theoretically if there weren't license restrictions I believe someone could even adapt MS algorithm for use as a module in OpenNI, to replace NITE...
+
+- - - - - - - - - - - - - - 
 
 * [Skeltrack](http://www.joaquimrocha.com/2012/03/21/announcing-skeltrack/) de Joaquim Rocha utiliza otro enfoque, pero aún así está limitado a una persona y a escenas sin otros objetos. 
 
