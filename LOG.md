@@ -433,11 +433,11 @@ Más pruebas con la desviación. No me acuerdo qué hice. !
 
 El profesor nos sugirió usar cosas ya hechas y no dejar de aprovechar la información de profundidad, e intentar con seguidores de esqueleto. 
 
-* Encontramos que OpenNI, o mejor dicho NITE, hacen un muy buen tracking del usuario, pero primero tiene que reconocerlo a partir de una pose determinada. Así las cosas, lo desechamos porque necesita la cooperación del usuario. La información disponible es escasa. Algunos sugieren que las últimas versiones pueden cargar una calibración anteriormente guardada para el usuario en cuestión, pero igual necesitan una calibración inicial
+* Encontramos que [OpenNI, o mejor dicho NITE, hacen un muy buen tracking del usuario, pero primero tiene que reconocerlo a partir de una pose determinada](http://wiki.ros.org/openni_tracker). Así las cosas, lo desechamos porque [necesita](http://answers.ros.org/question/30575/detecting-user-position-with-kinect-without-psi-pose/) la [cooperación](http://answers.ros.org/question/171676/is-psi-pose-necessary-for-openni-tracker-to-track/) del usuario. *EDIT: Hay [indicios](http://answers.ros.org/question/41745/openni-skeleton-tracking-still-requires-psi-pose-for-calibration-how-to-enable-the-auto-calibration/) de que [ha cambiado](http://answers.ros.org/question/12866/openni-tracker-not-producing-any-output/)...* La información disponible es escasa. [Algunos](http://answers.ros.org/question/171676/is-psi-pose-necessary-for-openni-tracker-to-track/) sugieren que las últimas versiones pueden cargar una calibración anteriormente guardada para el usuario en cuestión, pero igual necesitan una calibración inicial.
 
-* Skeltrack de Joaquim Rocha utiliza otro enfoque, pero aún así está limitado a una persona y a escenas sin otros objetos. 
+* [Skeltrack](http://www.joaquimrocha.com/2012/03/21/announcing-skeltrack/) de Joaquim Rocha utiliza otro enfoque, pero aún así está limitado a una persona y a escenas sin otros objetos. 
 
-* Encontramos un paquete de Human Tracking de ROS Industrial, pero es para Fuerte. Está desarrollado por Matteo Munaro y equipo. No logré hacerlo andar, a pesar de, al parecer, haber compilado correctamente todo - seguí los tutoriales de ROS para rosbuild (esto es antes de catkin)..tal vez estaba andando, pero yo no me dí cuenta. La documentación de uso es poca. 
+* Encontramos un paquete de [Human Tracking de ROS Industrial](https://github.com/ros-industrial/human_tracker), pero es para Fuerte. Está desarrollado por [Matteo Munaro y equipo](http://robotics.dei.unipd.it/images/Papers/Conferences/MunaroIAS13.pdf). No logré hacerlo andar, a pesar de, al parecer, haber compilado correctamente todo - seguí los tutoriales introductiorios de ROS, para rosbuild (esto es antes de catkin)..tal vez estaba andando, pero yo no me dí cuenta. La documentación de uso es poca. 
 ```
 The software first detects and then tracks people in the field of view of the sensors using machine learning techniques. The detection system is a cascade of successively more complex classifiers in the following order:
 
@@ -450,7 +450,7 @@ The software first detects and then tracks people in the field of view of the se
 The tracking software implements a particle filter in the x-y plane, and learns on-line using color histograms computed over vertical columns as features.
 ```
 
-* Matteo Munaro también está en el equipo de http://openptrack.org/ . Este anduvo bien, pero crasheaba sin mayor aviso. Tal vez con una instalación limpia funcione. Complejo, corre también sobre ROS.
+* Matteo Munaro también está en el equipo de http://openptrack.org/ . Este anduvo bien, pero crasheaba sin mayor aviso. Tal vez con una instalación limpia funcione. Complejo, corre también sobre ROS Indigo.
 
-* También probamos la cascada LBP con el modelo de VisionAry, y funcionó **mucho** mejor que las cascadas de opencv.
+* También probamos la cascada LBP con el [modelo de VisionAry](http://www.vision-ary.net/2015/03/largest-boosted-cascades-opencv-lbp-haar-hog/), y funcionó **mucho** mejor que las cascadas de opencv.
 
