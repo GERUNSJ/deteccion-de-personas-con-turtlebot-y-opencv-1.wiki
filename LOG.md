@@ -419,3 +419,36 @@ Limpia todos las predetecciones chiquitas, pero siguen vivos grandes trozos de p
 
 Implementado pero las desviaciones de las personas son chicas comparados con las de las paredes. Además en general son chicas. Verificar todo y matlab.
 **TODO:** Ver qué están dando las desviaciones entregadas por `meanStdDev`.
+
+
+***
+
+
+**2016/02/28 - Pablo**
+Más pruebas con la desviación. No me acuerdo qué hice. !
+
+***
+
+**2016/02/29 , 03/01 - Pablo **
+El profesor nos sugirió usar cosas ya hechas, e intentar con seguidores de esqueleto. 
+
+* Encontramos que OpenNI, o mejor dicho NITE, hacen un muy buen tracking del usuario, pero primero tiene que reconocerlo a partir de una pose determinada. Así las cosas, lo desechamos porque necesita la cooperación del usuario. La información disponible es escasa. Algunos sugieren que las últimas versiones pueden cargar una calibración anteriormente guardada para el usuario en cuestión, pero igual necesitan una calibración inicial
+
+* Skeltrack de Joaquim Rocha utiliza otro enfoque, pero aún así está limitado a una persona y a escenas sin otros objetos. 
+
+* Encontramos un paquete de Human Tracking de ROS Industrial, pero es para Fuerte. Está desarrollado por Matteo Munaro y equipo. No logré hacerlo andar, a pesar de, al parecer, haber compilado correctamente todo - seguí los tutoriales de ROS para rosbuild (esto es antes de catkin)..tal vez estaba andando, pero yo no me dí cuenta. La documentación de uso es poca. 
+```
+The software first detects and then tracks people in the field of view of the sensors using machine learning techniques. The detection system is a cascade of successively more complex classifiers in the following order:
+
+    Simple geometric consistency test
+    Ada Boost Classifier using 174 Haar-like features on the intensity image
+    Ada Boost Classifier using 174 Haar-like features on the disparity image
+    Support Vector Machine using 174 Haar-like features on the intensity image
+    Support Vector Machine using Histogram of Oriented Gradient features
+
+The tracking software implements a particle filter in the x-y plane, and learns on-line using color histograms computed over vertical columns as features.
+```
+
+* Matteo Munaro también está en el equipo de http://openptrack.org/ . Este anduvo bien, pero crasheaba sin mayor aviso. Tal vez con una instalación limpia funcione. Complejo, corre también sobre ROS.
+
+
