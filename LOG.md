@@ -429,7 +429,7 @@ Más pruebas con la desviación. No me acuerdo qué hice. !
 
 ***
 
-**2016/02/29 , 03/01 - Pablo **
+**2016/02/29 , 03/01 - Pablo**
 
 El profesor nos sugirió usar cosas ya hechas y no dejar de aprovechar la información de profundidad, e intentar con seguidores de esqueleto. 
 
