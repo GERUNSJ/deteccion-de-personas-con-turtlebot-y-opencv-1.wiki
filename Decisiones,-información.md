@@ -32,4 +32,4 @@ bool operator==(const struct_resultados& real, const struct_resultados& est)
 **Tasa de equivocación**(miss rate) = falsos_negativos / (falsos_negativos + verdaderos_positivos)
 **Falsos positivos por ventana**(FPPW) = falsos_positivos / n_imagenes_evaluadas
 
-Podemos usar como medida **100* tasa de equivocación / FPPW**
+Podemos usar como medida **100* tasa de equivocación x FPPW**
