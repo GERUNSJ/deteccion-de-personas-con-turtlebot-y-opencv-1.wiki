@@ -437,7 +437,7 @@ El profesor nos sugirió usar cosas ya hechas y no dejar de aprovechar la inform
 
 *EDIT1: Hay [indicios](http://answers.ros.org/question/41745/openni-skeleton-tracking-still-requires-psi-pose-for-calibration-how-to-enable-the-auto-calibration/) de que [ha cambiado](http://answers.ros.org/question/12866/openni-tracker-not-producing-any-output/)...*
 
-*EDIT2 : En Windows con el SDK de Microsoft, no hace falta la psi pose. *
+*EDIT2 : En Windows con el SDK de Microsoft, no hace falta la psi pose.*
 
 *EDIT3: Más info respecto a la no necesidad de la psi pose en versiones relativamente nuevas..Cuál?*
 
