@@ -1,3 +1,6 @@
+## Alcance ##
+* Personas completas (de pies a cabeza), y sin obstrucciones. 
+
 ## Formatos ##
 ### Información y resultados ###
 Las características de cada imagen, con las coordenadas de cada persona contenida total o parcialmente, se almacenarán en archivos CSV, uno por cada set de imagenes. Completa se refiere a si la persona marcada está contenida en su totalidad, de pies a cabeza, o no. 
