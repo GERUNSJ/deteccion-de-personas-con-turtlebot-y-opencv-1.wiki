@@ -482,3 +482,7 @@ The tracking software implements a particle filter in the x-y plane, and learns 
 
 * También probamos la cascada LBP con el [modelo de VisionAry](http://www.vision-ary.net/2015/03/largest-boosted-cascades-opencv-lbp-haar-hog/), y funcionó **mucho** mejor que las cascadas de opencv.
 
+
+- - - - - - - - - - - - - 
+
+Mergeo detector1 así como está, con el master. De allí sigo trabajando para #22
