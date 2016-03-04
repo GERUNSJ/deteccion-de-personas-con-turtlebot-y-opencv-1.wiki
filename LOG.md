@@ -487,6 +487,7 @@ The tracking software implements a particle filter in the x-y plane, and learns 
 
 Mergeo detector1 así como está, con el master. De allí sigo trabajando para #22
 
+
 ***
 
 
@@ -510,3 +511,11 @@ Comienzo el [DetectorFinal](https://github.com/GERUNSJ/dp_opencv/issues/23), que
 > It should be used only when CV_HAAR_FIND_BIGGEST_OBJECT is set and min_neighbors > 0. If the flag is set, the function does not look for candidates of a smaller size as soon as it has found the object (with enough neighbor candidates) at the current scale. Typically, when min_neighbors is fixed, the mode yields less accurate (a bit larger) object rectangle than the regular single-object mode (flags=CV_HAAR_FIND_BIGGEST_OBJECT), but it is much faster, up to an order of magnitude. A greater value of min_neighbors may be specified to improve the accuracy.
 
 Creo [#24](https://github.com/GERUNSJ/dp_opencv/issues/24) y [#25](https://github.com/GERUNSJ/dp_opencv/issues/25) relativos a la necesidad teórica de preprocesamiento antes de las cascadas Haar, LBP y el detector HOG, y referidas a lo que efectivamente están haciendo los programas de opencv. 
+
+
+
+***
+
+
+**2016/03/04 - Pablo** 
+Terminé el final, le agregué la información de profundidad. La cascada sigue detectando aun cuando la información de profundidad se perdió. Creo que conviene usar la cascada sola bien estricta, con muchos minNeighbors (5 o mas) y sacrificar verdaderos positivos a cambio de menos falsos positivos.
