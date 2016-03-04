@@ -519,3 +519,9 @@ Creo [#24](https://github.com/GERUNSJ/dp_opencv/issues/24) y [#25](https://githu
 
 **2016/03/04 - Pablo** 
 Terminé el final, le agregué la información de profundidad. La cascada sigue detectando aun cuando la información de profundidad se perdió. Creo que conviene usar la cascada sola bien estricta, con muchos minNeighbors (5 o mas) y sacrificar verdaderos positivos a cambio de menos falsos positivos.
+
+Me olvidé de escribir respecto a **Matlab** y **es_gradiente_disperso**... por qué el histograma? Es lo mismo hacer la media y desviación de los positivos o negativos. A esto lo probé en el script5.m , pero me daba distinto. Creo que por que, eureka, en el de los histogramas estabamos eliminando el cero, cuando tranquilamente pueden haber muchos ceros dentro del área de interés. Habría que rehacerlo, aunque la idea sigue siendo válida y correcta.
+
+Mergeo resultados y matlab con el master.
+
+Empiezo scritps de automatización, en bash.
