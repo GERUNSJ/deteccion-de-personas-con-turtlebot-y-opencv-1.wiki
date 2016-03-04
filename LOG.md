@@ -496,7 +496,7 @@ Hice que el programa principal cargue tanto la carpeta a color como la de profun
 Comienzo el [DetectorFinal](https://github.com/GERUNSJ/dp_opencv/issues/23), que usará Haar con opción a filtrado con altura estimada por la profundidad. Le falta la profundidad, pero ya anda bien como cascada.
 
 [Encontré](http://stackoverflow.com/questions/6119772/face-detector-parameters-for-opencv-cv-haar-scale-image/35785568#35785568) un posible significado de los flags de detectMultiScale de las cascadas:
-
+```
 >     DO_CANNY_PRUNING
 >     If it is set, the function uses Canny edge detector to reject some image regions that contain too few or too much edges and thus can not contain the searched object. The particular threshold values are tuned for face detection and in this case the pruning speeds up the processing
 
@@ -508,5 +508,5 @@ Comienzo el [DetectorFinal](https://github.com/GERUNSJ/dp_opencv/issues/23), que
 
 >     DO_ROUGH_SEARCH
 >     It should be used only when CV_HAAR_FIND_BIGGEST_OBJECT is set and min_neighbors > 0. If the flag is set, the function does not look for candidates of a smaller size as soon as it has found the object (with enough neighbor candidates) at the current scale. Typically, when min_neighbors is fixed, the mode yields less accurate (a bit larger) object rectangle than the regular single-object mode (flags=CV_HAAR_FIND_BIGGEST_OBJECT), but it is much faster, up to an order of magnitude. A greater value of min_neighbors may be specified to improve the accuracy.
-
+```
 Creo [#24](https://github.com/GERUNSJ/dp_opencv/issues/24) y [#25](https://github.com/GERUNSJ/dp_opencv/issues/25) relativos a la necesidad teórica de preprocesamiento antes de las cascadas Haar, LBP y el detector HOG, y referidas a lo que efectivamente están haciendo los programas de opencv. 
