@@ -533,3 +533,11 @@ Añadí otras medidas de bondad,
 ```
 
 Bondad 3 sirve en el caso de que FFPW sea 0, pero el miss_rate podría ser alto. Bondad 2 añade el tiempo a la ecuación.
+
+
+
+***
+
+
+**2016/03/05 - Pablo** 
+Hice un script base.sh y otro para detector final. Sin embargo las pruebas están todas juntas y desordenadas. Para ser más científicos deberíamos variar sólo un parámetro a la vez, y luego hacer mezclas con lo mejor de lo anterior. Se puede hacer un archivo para cada variación. 
