@@ -525,3 +525,11 @@ Me olvidé de escribir respecto a **Matlab** y **es_gradiente_disperso**... por 
 Mergeo resultados y matlab con el master.
 
 Empiezo scritps de automatización, en bash.
+
+Añadí otras medidas de bondad, 
+```cpp
+	cout << "\nMiss rate * tiempo promedio = " << bondad3;
+	cout << "\n100*Miss rate * FPPW * tiempo promedio = " << bondad2;
+```
+
+Bondad 3 sirve en el caso de que FFPW sea 0, pero el miss_rate podría ser alto. Bondad 2 añade el tiempo a la ecuación.
