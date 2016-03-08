@@ -543,3 +543,14 @@ Bondad 3 sirve en el caso de que FFPW sea 0, pero el miss_rate podría ser alto.
 Hice un script base.sh y otro para detector final. Sin embargo las pruebas están todas juntas y desordenadas. Para ser más científicos deberíamos variar sólo un parámetro a la vez, y luego hacer mezclas con lo mejor de lo anterior. Se puede hacer un archivo para cada variación. 
 
 Ya lo arreglé, hice muchos archivos para ir variando de a un parámetro. Me dí cuenta de que lo he hecho a todo para el set1, así que voy a tener que modificarlo para hacerlo variable.
+
+
+
+
+***
+
+
+**2016/03/06 , 07 - Pablo** 
+Terminé los scripts. Ahora se puede elegir set, y además los resultados de cada prueba son escritos en un formato tal que puedan ser fácilmente importados a una tabla. Los bash scripts son muy poderosos! 
+
+Hay que llamar a llamartodos.sh. Desde ahi se importan los otros.
