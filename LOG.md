@@ -566,3 +566,16 @@ Añadí la eliminación de duplicados al detectorHOG.
 Estuve viendo información para [capturar los nuevos sets](https://github.com/GERUNSJ/dp_opencv/issues/27) y calibrar las cámaras.
 
 INTERESANTE: http://learn.turtlebot.com/
+
+
+
+***
+
+
+**2016/03/09 - Pablo** 
+Estuve viendo más sobre la calibración. Ver el detallado en [#27](https://github.com/GERUNSJ/dp_opencv/issues/27).
+* El turtlebot se niega a transmitir simultaneamente la imagen de la cámara IR y la RGB, por lo cuál la calibración estéreo es inviable.
+* Las imágenes están temporal y espacialmente desfasadas. 
+* Las imágenes de profundidad del set1 son tanto registered como rectified, sea lo que sea que signifiquen. 
+
+Por lo tanto, lo único que podemos hacer es calibrar cada cámara independientemente. Ya imprimimos los tableros, así que mañana calibro. Luego quedará hacer un set nuevo. Podemos intentar usar la sincronización de suscriptores..
