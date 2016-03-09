@@ -554,3 +554,15 @@ Ya lo arreglé, hice muchos archivos para ir variando de a un parámetro. Me dí
 Terminé los scripts. Ahora se puede elegir set, y además los resultados de cada prueba son escritos en un formato tal que puedan ser fácilmente importados a una tabla. Los bash scripts son muy poderosos! 
 
 Hay que llamar a llamartodos.sh. Desde ahi se importan los otros.
+
+
+
+
+***
+
+
+**2016/03/08 - Pablo** 
+Añadí la eliminación de duplicados al detectorHOG. 
+Estuve viendo información para [capturar los nuevos sets](https://github.com/GERUNSJ/dp_opencv/issues/27) y calibrar las cámaras.
+
+INTERESANTE: http://learn.turtlebot.com/
