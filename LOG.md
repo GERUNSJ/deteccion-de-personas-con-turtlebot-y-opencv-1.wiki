@@ -579,3 +579,13 @@ Estuve viendo más sobre la calibración. Ver el detallado en [#27](https://gith
 * Las imágenes de profundidad del set1 son tanto registered como rectified, sea lo que sea que signifiquen. 
 
 Por lo tanto, lo único que podemos hacer es calibrar cada cámara independientemente. Ya imprimimos los tableros, así que mañana calibro. Luego quedará hacer un set nuevo. Podemos intentar usar la sincronización de suscriptores..
+
+
+***
+
+
+**2016/03/10 - Pablo** 
+
+Calibradas las cámaras del turtlebot 1 con rgb e ir con
+`rosrun camera_calibration cameracalibrator.py image:=/camera/rgb/image_rect_mono camera:=/camera/rgb --size 10x7 --square 0.034`
+`rosrun camera_calibration cameracalibrator.py image:=/camera/ir/image_raw camera:=/camera/ir --size 10x7 --square 0.034`
