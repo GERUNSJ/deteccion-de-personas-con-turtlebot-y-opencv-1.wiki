@@ -574,7 +574,7 @@ INTERESANTE: http://learn.turtlebot.com/
 
 **2016/03/09 - Pablo** 
 Estuve viendo más sobre la calibración. Ver el detallado en [#27](https://github.com/GERUNSJ/dp_opencv/issues/27).
-* El turtlebot se niega a transmitir simultaneamente la imagen de la cámara IR y la RGB, por lo cuál la calibración estéreo es inviable.
+* El turtlebot se niega a transmitir simultaneamente la imagen de la cámara IR y la RGB, por lo cuál la calibración estéreo es inviable.*EDIT: Sí se puede, pero es bastante trabajo. Implica simular uno de los streams. Ver acá: http://wiki.ros.org/openni_launch/Tutorials/ExtrinsicCalibration*
 * Las imágenes están temporal y espacialmente desfasadas. 
 * Las imágenes de profundidad del set1 son tanto registered como rectified, sea lo que sea que signifiquen. 
 
@@ -588,4 +588,5 @@ Por lo tanto, lo único que podemos hacer es calibrar cada cámara independiente
 
 Calibradas las cámaras del turtlebot 1 con rgb e ir con
 `rosrun camera_calibration cameracalibrator.py image:=/camera/rgb/image_rect_mono camera:=/camera/rgb --size 10x7 --square 0.034`
+
 `rosrun camera_calibration cameracalibrator.py image:=/camera/ir/image_raw camera:=/camera/ir --size 10x7 --square 0.034`
