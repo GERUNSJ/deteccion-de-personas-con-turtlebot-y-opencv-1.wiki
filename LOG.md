@@ -599,9 +599,10 @@ MUCHO DE LO HECHO EN LOS DÍAS NO DOCUMENTADOS ESTÁ EN LOS ISSUES RESPECTIVOS
 ***
 
 **2016/03/22 - Pablo**
-*Calibramos las cámaras de los 2 turtlebots. Se observa menor variación espacial, pero hay. La variación temporal es menor ahora, con suscriptores sincronizados.
-*Tomamos nuevos sets de imágenes. Con 1 persona, 2 personas, y en altura. **poner altura en posibles mejoras en las conclusiones**
-*Creamos paquetes que usan headers y múltiples cpps. La clave es añadir los cpps y nada más:
+
+* Calibramos las cámaras de los 2 turtlebots. Se observa menor variación espacial, pero hay. La variación temporal es menor ahora, con suscriptores sincronizados.
+* Tomamos nuevos sets de imágenes. Con 1 persona, 2 personas, y en altura. **poner altura en posibles mejoras en las conclusiones**
+* Creamos paquetes que usan headers y múltiples cpps. La clave es añadir los cpps y nada más:
 ```
 # Declare the executable, along with its source files.
 add_executable(guardar_imagenes guardar_imagenes.cpp pepito.cpp)
