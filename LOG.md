@@ -590,3 +590,23 @@ Calibradas las cámaras del turtlebot 1 con rgb e ir con
 `rosrun camera_calibration cameracalibrator.py image:=/camera/rgb/image_rect_mono camera:=/camera/rgb --size 10x7 --square 0.034`
 
 `rosrun camera_calibration cameracalibrator.py image:=/camera/ir/image_raw camera:=/camera/ir --size 10x7 --square 0.034`
+
+
+***
+
+MUCHO DE LO HECHO EN LOS DÍAS NO DOCUMENTADOS ESTÁ EN LOS ISSUES RESPECTIVOS
+
+***
+
+**2016/03/22 - Pablo**
+*Calibramos las cámaras de los 2 turtlebots. Se observa menor variación espacial, pero hay. La variación temporal es menor ahora, con suscriptores sincronizados.
+*Tomamos nuevos sets de imágenes. Con 1 persona, 2 personas, y en altura. **poner altura en posibles mejoras en las conclusiones**
+*Creamos paquetes que usan headers y múltiples cpps. La clave es añadir los cpps y nada más:
+```
+# Declare the executable, along with its source files.
+add_executable(guardar_imagenes guardar_imagenes.cpp pepito.cpp)
+```
+
+Queda añadir algunas cosas a los detectores, como Blur y normalización de la imagen de profundidad, separar las imagenes de los sets en carpetas, añadir las nuevas variaciones a los batchs y correr todo. Mientras tanto seguimos con el nodo final.
+
+
