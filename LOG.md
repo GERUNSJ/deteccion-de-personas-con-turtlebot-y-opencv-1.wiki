@@ -611,3 +611,7 @@ add_executable(guardar_imagenes guardar_imagenes.cpp pepito.cpp)
 Queda añadir algunas cosas a los detectores, como Blur y normalización de la imagen de profundidad, separar las imagenes de los sets en carpetas, añadir las nuevas variaciones a los batchs y correr todo. Mientras tanto seguimos con el nodo final.
 
 
+***
+
+**2016/03/23 - Pablo**
+Añadidos blur a HOG y final. Nuevos parámetros en HOG: blurear, tamanio_blur y hit_threshold. Hay variaciones en hit_threshold, pero no encontré mucha información. Podemos probar con 0, 0.1, 0.5, 1, 2 
