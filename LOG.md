@@ -624,3 +624,6 @@ groupRectangles anda, y muy bien. Agrupa los rectangulos cuya relación entre la
 ``` C++: void groupRectangles(vector<Rect>& rectList, int groupThreshold, double eps=0.2)```
 
 Para agrupar sin eliminar, es cuestión de groupThreshold = 1, y eps según se desee. **El detector de cascada y el de HOG lo usan como minNeighbors, pero no permiten variar eps. Ambos lo tienen hardcodeado a 0.2**
+
+
+RUN3 TIENE ALGUNAS CORRECCIONES EN HOG, PERO LO PRINCIPAL ES QUE PARA AMBOS SACAMOS EL AGRUPAMIENTO QUE HACÍAMOS POSTDETECCIÓN, CON NUESTRO CRITERIO. SÓLO SERVÍA SI MINNEIGHBORS ERA MUY BAJO O NULO - Y DE CUALQUIER MANERA HUBIESE SIDO MEJOR USAR GROUPRECTANGLES CON EPS VARIABLE. LO DEJAMOS ASÍ COMO ESTÁ Y QUE AGRUPE CON MINNEIGHBORS (EPS 02). NÓTESE QUE ES TOTALMENTE INVÁLIDO USAR MINNEIGHBORS 0, PORQUE DEJA TODO Y LOS RESULTADOS PARECEN BUENOS PERO SON HORRIBLES.
