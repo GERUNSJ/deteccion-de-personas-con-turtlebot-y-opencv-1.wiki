@@ -615,3 +615,12 @@ Queda añadir algunas cosas a los detectores, como Blur y normalización de la i
 
 **2016/03/23 - Pablo**
 Añadidos blur a HOG y final. Nuevos parámetros en HOG: blurear, tamanio_blur y hit_threshold. Hay variaciones en hit_threshold, pero no encontré mucha información. Podemos probar con 0, 0.1, 0.5, 1, 2 
+
+***
+
+**2016/03/29 - Pablo**
+groupRectangles anda, y muy bien. Agrupa los rectangulos cuya relación entre lados sea menor a *eps* y crea un rectángulo promedio de los agrupados.
+
+``` C++: void groupRectangles(vector<Rect>& rectList, int groupThreshold, double eps=0.2)```
+
+Para agrupar sin eliminar, es cuestión de groupThreshold = 1, y eps según se desee. **El detector de cascada y el de HOG lo usan como minNeighbors, pero no permiten variar eps. Ambos lo tienen hardcodeado a 0.2**
