@@ -1,5 +1,7 @@
 ## Alcance ##
-* Personas completas (de pies a cabeza), y sin obstrucciones. 
+~~* Personas completas (de pies a cabeza), y sin obstrucciones.~~
+
+Siguiendo la recomendación del profesor, marcamos todas las personas que fueran al menos 50% visibles. Por tanto, incluímos muchas personas incompletas para las cuales los detectores no están entrenados.
 
 ## Formatos ##
 ### Información y resultados ###
@@ -31,8 +33,9 @@ bool operator==(const struct_resultados& real, const struct_resultados& est)
 ```
 
 ## Evaluación ##
+Usamos el [valor F](https://es.wikipedia.org/wiki/Valor-F), con F = 0.5 para priorizar la precisión sobre la recuperación.
 
-**Tasa de equivocación**(miss rate) = falsos_negativos / (falsos_negativos + verdaderos_positivos)
-**Falsos positivos por ventana**(FPPW) = falsos_positivos / n_imagenes_evaluadas
+$$F\_{0.5}=(1+0.5^{2})\*\\frac{precisi\\acute{o}n\*recuperaci\\acute{o}n}{0.5^{2}\*precisi\\acute{o}n+recuperaci\\acute{o}n}$$
 
-Podemos usar como medida **100* tasa de equivocación x FPPW**
+ 
+
